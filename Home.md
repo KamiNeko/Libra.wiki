@@ -1,1 +1,1 @@
-Welcome to the Libra wiki!
+[Level Structure](https://github.com/KamiNeko/Libra/wiki/Level-Structure)
